@@ -7,6 +7,7 @@ const Register = () => {
     name: "",
     email: "",
     password: "",
+    role: "Employee",
   });
 
   const [error, setError] = useState("");
@@ -107,6 +108,20 @@ const Register = () => {
                 required
               />
             </div>
+            <div className="field">
+  <label>Role</label>
+
+  <select
+    name="role"
+    value={form.role}
+    onChange={handleChange}
+    required
+  >
+    <option value="Employee">Employee</option>
+    <option value="Manager">Manager</option>
+    <option value="Admin">Admin</option>
+  </select>
+</div>
 
             <button type="submit" className="btn-login">
               Register

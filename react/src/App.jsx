@@ -5,6 +5,8 @@ import ProtectedRoute from "./components/ProtectedRoute";
 
 import Login from "./pages/Login";
 import Dashboard from "./pages/Dashboard";
+import IdeaGenerator from "./pages/IdeaGenerator";
+import SavedIdeas from "./pages/SavedIdeas";
 
 function App() {
   return (
@@ -25,6 +27,23 @@ function App() {
               </ProtectedRoute>
             }
           />
+          <Route
+  path="/idea-generator"
+  element={
+    <ProtectedRoute>
+      <IdeaGenerator />
+    </ProtectedRoute>
+  }
+/>
+
+<Route
+  path="/saved-ideas"
+  element={
+    <ProtectedRoute>
+      <SavedIdeas />
+    </ProtectedRoute>
+  }
+/>
         </Routes>
       </BrowserRouter>
     </AuthProvider>

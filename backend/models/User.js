@@ -16,6 +16,12 @@ const userSchema = new mongoose.Schema({
     type: String,
     required: true,
   },
+
+  role: {
+    type: String,
+    enum: ["Employee", "Manager", "Admin"],
+    default: "Employee",
+  },
 });
 
 module.exports = mongoose.model("User", userSchema);

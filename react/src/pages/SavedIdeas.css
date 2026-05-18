@@ -1,0 +1,74 @@
+.saved-page{
+  min-height:100vh;
+  background:#050816;
+  color:white;
+  padding:40px;
+}
+
+.saved-title{
+  text-align:center;
+  font-size:48px;
+  margin-bottom:40px;
+}
+
+.saved-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+  gap:25px;
+}
+
+.saved-card{
+  background:#111827;
+  padding:25px;
+  border-radius:20px;
+  border:1px solid rgba(255,255,255,0.1);
+  transition:0.3s;
+}
+
+.saved-card:hover{
+  transform:translateY(-5px);
+  border-color:#7c3aed;
+}
+
+.saved-card h2{
+  margin-bottom:15px;
+  color:#a855f7;
+}
+
+.saved-card p{
+  color:#d1d5db;
+  margin-bottom:20px;
+}
+
+.saved-info{
+  display:flex;
+  justify-content:space-between;
+  margin-top:10px;
+  color:#9ca3af;
+}
+.saved-status{
+  margin-top:15px;
+  font-weight:bold;
+  color:#22c55e;
+}
+
+.approve-btn{
+  margin-top:15px;
+  margin-right:10px;
+  padding:10px 16px;
+  border:none;
+  border-radius:10px;
+  background:#22c55e;
+  color:white;
+  cursor:pointer;
+}
+
+.reject-btn{
+  margin-top:15px;
+  padding:10px 16px;
+  border:none;
+  border-radius:10px;
+  background:#ef4444;
+  color:white;
+  cursor:pointer;
+}

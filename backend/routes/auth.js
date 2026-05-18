@@ -7,7 +7,7 @@ const router = express.Router();
 
 // REGISTER
 router.post("/register", async (req, res) => {
-  const { name, email, password } = req.body;
+  const { name, email, password, role } = req.body;
 
   try {
 
@@ -27,6 +27,7 @@ router.post("/register", async (req, res) => {
       name,
       email,
       password: hashedPassword,
+      role,
     });
 
     await user.save();
@@ -73,7 +74,8 @@ router.post("/login", async (req, res) => {
       user: {
         id: user._id,
         name: user.name,
-        email: user.email
+        email: user.email,
+        role: user.role
       }
     });
 
